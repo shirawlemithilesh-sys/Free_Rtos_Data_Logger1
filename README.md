@@ -157,4 +157,15 @@ STM32_FreeRTOS_Multi_Sensor_Data_Logger/
 
 Core sensor acquisition, FreeRTOS task execution, UART monitoring and I2C LCD integration have been implemented and tested on hardware.
 
-## Future
+## Future Improvements
+
+- Add data logging to external storage.
+- Implement low-power operation.
+- Improve sensor event handling using hardware interrupts.
+- Add wireless data transmission for remote monitoring.
+
+---
+
+**Developed by Mithilesh Shirawle**  
+Electronics and Telecommunication Engineering  
+GitHub: [shirawlemithilesh-sys](https://github.com/shirawlemithilesh-sys)
