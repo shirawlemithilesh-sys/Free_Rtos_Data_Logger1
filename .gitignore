@@ -1,0 +1,8 @@
+
+Debug/
+Release/
+.metadata/
+*.launch
+.DS_Store
+Thumbs.db
+desktop.ini
